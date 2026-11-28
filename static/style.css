@@ -1,0 +1,140 @@
+* { box-sizing: border-box; }
+
+body {
+    margin: 0;
+    background: #f5f6f8;
+    color: #1f2937;
+    font-family: system-ui, sans-serif;
+}
+
+header {
+    background: white;
+    padding: 22px 6%;
+    border-bottom: 3px solid #ffc400;
+}
+
+.brand {
+    font-size: 19px;
+    font-weight: 800;
+}
+
+header p, .intro p {
+    color: #64748b;
+}
+
+main {
+    max-width: 1000px;
+    margin: 35px auto;
+    padding: 20px;
+}
+
+h1 {
+    font-size: clamp(32px, 5vw, 48px);
+    margin-bottom: 8px;
+}
+
+.badge {
+    background: #fff3c4;
+    padding: 8px 12px;
+    border-radius: 6px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.stats {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+    margin: 30px 0;
+}
+
+.stats article, .panel {
+    background: white;
+    padding: 24px;
+    border: 1px solid #e5e7eb;
+    border-radius: 12px;
+}
+
+.stats strong {
+    display: block;
+    font-size: 36px;
+    margin-top: 12px;
+}
+
+form {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+input {
+    flex: 1;
+    min-width: 0;
+    padding: 14px;
+    border: 1px solid #d1d5db;
+    border-radius: 7px;
+    font-size: 15px;
+}
+
+button {
+    background: #ffc400;
+    color: #1f2937;
+    border: none;
+    border-radius: 7px;
+    padding: 12px 18px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.secondary {
+    background: #1f2937;
+    color: white;
+    margin-top: 20px;
+}
+
+.task {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    border-bottom: 1px solid #e5e7eb;
+    padding: 15px 0;
+}
+
+.task span {
+    flex: 1;
+    overflow-wrap: anywhere;
+}
+
+.done {
+    text-decoration: line-through;
+    color: #64748b;
+}
+
+.services {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 25px;
+}
+
+.services span {
+    background: #e5e7eb;
+    padding: 8px 12px;
+    border-radius: 6px;
+    font-size: 13px;
+}
+
+footer {
+    text-align: center;
+    padding: 30px;
+    color: #64748b;
+}
+
+#message { color: #166534; }
+
+@media (max-width: 600px) {
+    .stats { gap: 8px; }
+    .stats article { padding: 12px; }
+    .task { flex-wrap: wrap; }
+    form { flex-direction: column; }
+}

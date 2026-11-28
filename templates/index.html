@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport"
+      content="width=device-width, initial-scale=1">
+<meta name="csrf-token" content="{{ csrf }}">
+<title>Cloud Task Manager</title>
+<link rel="stylesheet"
+      href="/static/style.css">
+<script src="/static/app.js" defer></script>
+</head>
+<body>
+<header>
+    <div class="brand">CLOUD TASK MANAGER</div>
+    <p>Google Cloud Platform | Module 03</p>
+</header>
+
+<main>
+    <section class="intro">
+        <span class="badge">CLOUD APPLICATION</span>
+        <h1>Manage your tasks.</h1>
+        <p>Powered by Cloud Run, Firestore and Cloud Storage.</p>
+    </section>
+
+    <section class="stats">
+        <article>Total tasks<strong id="total">0</strong></article>
+        <article>Pending<strong id="pending">0</strong></article>
+        <article>Completed<strong id="completed">0</strong></article>
+    </section>
+
+    <section class="panel">
+        <h2>My Tasks</h2>
+
+        <form id="task-form">
+            <input id="title"
+                   aria-label="Task title"
+                   placeholder="Enter a new task"
+                   maxlength="200" required>
+            <button type="submit">Add Task</button>
+        </form>
+
+        <div id="tasks"></div>
+
+        <button id="export" class="secondary">
+            Export to Cloud Storage
+        </button>
+
+        <p id="message" role="status"></p>
+    </section>
+
+    <section class="services">
+        <span>Cloud Run</span>
+        <span>Firestore</span>
+        <span>Cloud Storage</span>
+        <span>Secret Manager</span>
+    </section>
+</main>
+
+<footer>
+    Cloud Services &amp; Web App Deployment
+</footer>
+</body>
+</html>

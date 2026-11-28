@@ -1,0 +1,22 @@
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*credentials*.json
+*service-account*.json
+__pycache__/
+.pytest_cache/
+.venv/
+*.pyc
+*.log
+
+# Local credentials and sensitive inspection reports
+*.p12
+*.pfx
+*.token
+*.secret
+docs/reports/final-cloud-inspection.txt
+docs/reports/final-correction.txt
+docs/reports/final-acceptance.txt
+docs/unit-test-results.txt
